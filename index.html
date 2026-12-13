@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wang Zhaoli · 作品集</title><link rel="stylesheet" href="style.css"><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wang Zhaoli · Portfolio</title><link rel="stylesheet" href="style.css"><style>
 :root{color-scheme:light}body{background:#f8f7f2;color:#292b29}header{background:#f8f7f2f5;border-color:#cbc9bf;padding:16px 6%}.brand{font-family:Georgia,serif;letter-spacing:0;font-size:23px}.brand span,.section-title span,.note,.scene p,dialog p,.project-caption p,.upcoming,footer{color:#62655b}main{max-width:1220px}.intro{padding:clamp(54px,8vw,108px) 0 46px}.intro h1,#studio h1{font-family:Georgia,"Songti SC",SimSun,serif;font-weight:400;font-size:clamp(50px,8vw,104px);line-height:1.04;letter-spacing:-.055em;margin:12px 0 24px}.intro p{max-width:32em}.kicker{color:#695f4a;letter-spacing:.1em;font-size:14px}.catalog{padding:0 0 60px}.section-title,.upcoming{border-color:#bcbcb1}.section-title{padding:16px 0 24px}.section-title h2,h3,#studio h2{font-family:Georgia,"Songti SC",SimSun,serif}.project{display:block}.cover{display:block;width:100%;height:auto}.project-caption{padding:18px 0 28px}.project-caption h3{margin:0}.upcoming{margin:0;padding:16px 0}.upcoming h3{margin:0}.pill,.actions a{border:0;border-bottom:1px solid currentColor;border-radius:0;padding:2px 0}.actions{align-items:center;gap:22px;flex-wrap:wrap}button{color:#292b29;border-color:#a6a99b}.filters button.active,button:hover{background:#39463b;color:white}.scene:hover{color:#435640}.scene h3{font-weight:400}dialog{background:#f8f7f2;color:#292b29;border-color:#a6a99b}.close{padding:4px 14px}footer{border-top:1px solid #cbc9bf}a:focus-visible,button:focus-visible{outline-color:#566d52}#studio{padding:48px 0}#library{scroll-margin:90px;padding-top:32px}[hidden]{display:none!important}@media(max-width:600px){nav{gap:12px}.intro h1{font-size:56px}.project-caption{gap:16px}.actions{gap:14px}}
 </style></head><body>
-<header><a class="brand" href="#home">Wang Zhaoli</a><nav><a href="#about">个人介绍</a><a href="#work">作品目录</a></nav></header>
-<main><div id="home"><section class="intro" id="about"><span class="kicker">学生作品集</span><h1>Wang Zhaoli</h1><p>你好，我是 Wang Zhaoli。这里收录我的创作练习。最近的项目「片刻之间」从一个问题开始：同一个空间，换一种风格，会带来怎样的感受？</p></section>
-<section class="catalog" id="work"><div class="section-title"><h2>作品目录</h2><span>Works</span></div><a class="project" href="#project-1"><img class="cover" src="images/test_yixing.png" alt="片刻之间的异星场景封面"><div class="project-caption"><div><h3>片刻之间</h3><p>项目 1 · 交互设计练习</p></div><span class="pill">查看作品</span></div></a><div class="upcoming"><h3>项目 2</h3><span>整理中</span></div></section></div>
-<section id="studio" hidden><a href="#work">返回作品目录</a><h1>片刻之间</h1><p>从题材出发，探索不同风格的场景。</p><div class="actions"><a href="#start">开始 · 选择风格</a><a href="#library">场景库</a><button id="history">历史记录</button></div><div id="chooser" hidden><h2>选择风格</h2><button id="recommend">推荐场景</button> <button id="random">随机探索</button> <a href="#library">按题材浏览</a></div><div id="library" hidden><h2>场景库</h2><div id="filters" class="filters"></div><div id="scenes" class="scenes"></div><p class="note">场景为交互练习的视觉示意。</p></div></section></main>
-<footer><span>Wang Zhaoli</span><a href="#home">返回首页</a></footer><dialog id="modal"><button class="close">关闭</button><div id="detail"></div></dialog><script src="app.js"></script><script>
+<header><a class="brand" href="#home">Wang Zhaoli</a><nav><a href="#about">About</a><a href="#work">Selected work</a></nav></header>
+<main><div id="home"><section class="intro" id="about"><span class="kicker">Student portfolio</span><h1>Wang Zhaoli</h1><p>Hi, I’m Wang Zhaoli. This is a collection of my creative studies. My latest project, In Between Moments, began with a question: how does changing the style of a space change the way it feels?</p></section>
+<section class="catalog" id="work"><div class="section-title"><h2>Selected work</h2><span>Works</span></div><a class="project" href="#project-1"><img class="cover" src="images/test_yixing.png" alt="An alien landscape from In Between Moments"><div class="project-caption"><div><h3>In Between Moments</h3><p>Project 1 · Interaction design study</p></div><span class="pill">View project</span></div></a><div class="upcoming"><h3>Project 2</h3><span>In progress</span></div></section></div>
+<section id="studio" hidden><a href="#work">Back to selected work</a><h1>In Between Moments</h1><p>Explore scenes in different styles, starting with a theme.</p><div class="actions"><a href="#start">Start · Choose a style</a><a href="#library">Scene library</a><button id="history">History</button></div><div id="chooser" hidden><h2>Choose a style</h2><button id="recommend">Recommended scenes</button> <button id="random">Explore at random</button> <a href="#library">Browse by theme</a></div><div id="library" hidden><h2>Scene library</h2><div id="filters" class="filters"></div><div id="scenes" class="scenes"></div><p class="note">Illustrative scenes for an interaction design study.</p></div></section></main>
+<footer><span>Wang Zhaoli</span><a href="#home">Back to home</a></footer><dialog id="modal"><button class="close">Close</button><div id="detail"></div></dialog><script src="app.js"></script><script>
 function navigate(){
   const view=location.hash.slice(1);
   const inProject=['project-1','start','library','explore'].includes(view);
@@ -14,7 +14,7 @@ function navigate(){
   document.getElementById('studio').hidden=!inProject;
   document.getElementById('chooser').hidden=view!=='start';
   document.getElementById('library').hidden=!['library','explore'].includes(view);
-  document.title=inProject?'片刻之间 · Wang Zhaoli':'Wang Zhaoli · 作品集';
+  document.title=inProject?'In Between Moments · Wang Zhaoli':'Wang Zhaoli · Portfolio';
   if(inProject||view==='home'||!view) window.scrollTo(0,0);
   else document.getElementById(view)?.scrollIntoView();
 }
@@ -25,3 +25,4 @@ document.getElementById('recommend').onclick=()=>{
 window.addEventListener('hashchange',navigate);
 navigate();
 </script></body></html>
+
